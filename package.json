@@ -1,8 +1,8 @@
 {
-  "name": "${PROJECT_NAME}",
+  "name": "sayt_egzamen",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "egzamen_sayt.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
